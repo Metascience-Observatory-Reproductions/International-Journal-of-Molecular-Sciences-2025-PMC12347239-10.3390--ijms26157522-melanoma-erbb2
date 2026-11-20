@@ -1,0 +1,15 @@
+panel,group,label
+4a-lower,NCTD 3,**
+4a-lower,PTX 30,*
+4a-lower,PTX 60,*
+4a-lower,PTX 60 + NCTD 0.75,*
+4a-upper,NCTD 0.75,***
+4a-upper,NCTD 3,***
+4a-upper,PTX 30,**
+4a-upper,PTX 60,***
+4a-upper,PTX 60 + NCTD 0.75,***
+4a-upper,PTX 60 + NCTD 3,***
+4b-upper,PTX 60 + NCTD 0.75,**
+4b-upper,PTX 60 + NCTD 3,***
+4b-lower,PTX 60 + NCTD 0.75,*
+4b-lower,PTX 60 + NCTD 3,**

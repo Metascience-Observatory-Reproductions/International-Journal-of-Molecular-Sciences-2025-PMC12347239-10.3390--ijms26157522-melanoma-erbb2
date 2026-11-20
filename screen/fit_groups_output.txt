@@ -1,0 +1,29 @@
+4a-lower CONTROL              dots used 18 best start 200203 |r| 0.870263120 next best 0.8511 loc  scale 
+4a-lower NCTD 0.75            dots used 16 best start 59433 |r| 0.883462514 next best 0.8706 loc  scale 
+4a-lower NCTD 3               dots used 16 best start 257255 |r| 0.876880761 next best 0.8556 loc  scale 
+4a-lower PTX 30               dots used 17 best start 223186 |r| 0.893709361 next best 0.8787 loc  scale 
+4a-lower PTX 60               dots used 16 best start 270442 |r| 0.919821300 next best 0.9174 loc  scale 
+4a-lower PTX 60 + NCTD 0.75   dots used 15 best start 76809 |r| 0.915286974 next best 0.9109 loc  scale 
+4a-lower PTX 60 + NCTD 3      dots used 18 best start 8618 |r| 0.894867464 next best 0.8654 loc  scale 
+4a-upper CONTROL              dots used 18 best start 1656 |r| 0.999999994 next best 0.8832 loc 0.592844 scale 0.167601
+4a-upper NCTD 0.75            dots used 18 best start 1674 |r| 0.999999993 next best 0.8790 loc 0.325162 scale 0.115825
+4a-upper NCTD 3               dots used 18 best start 1692 |r| 0.999999991 next best 0.8444 loc 0.321314 scale 0.127195
+4a-upper PTX 30               dots used 18 best start 1710 |r| 0.999999997 next best 0.8791 loc 0.426545 scale 0.182356
+4a-upper PTX 60               dots used 18 best start 1728 |r| 0.999999994 next best 0.8743 loc 0.323867 scale 0.127954
+4a-upper PTX 60 + NCTD 0.75   dots used 18 best start 1746 |r| 0.999999991 next best 0.8838 loc 0.369046 scale 0.121988
+4a-upper PTX 60 + NCTD 3      dots used 18 best start 1764 |r| 0.999999998 next best 0.8730 loc 0.239889 scale 0.183164
+4b-upper CONTROL              dots used 18 best start 222573 |r| 0.882989175 next best 0.8805 loc  scale 
+4b-upper NCTD 0.75            dots used 18 best start 169251 |r| 0.878101432 next best 0.8766 loc  scale 
+4b-upper NCTD 3               dots used 18 best start 261780 |r| 0.907988199 next best 0.8684 loc  scale 
+4b-upper PTX 30               dots used 18 best start 278323 |r| 0.870457813 next best 0.8547 loc  scale 
+4b-upper PTX 60               dots used 18 best start 176812 |r| 0.885164416 next best 0.8787 loc  scale 
+4b-upper PTX 60 + NCTD 0.75   dots used 18 best start 36403 |r| 0.884070089 next best 0.8664 loc  scale 
+4b-upper PTX 60 + NCTD 3      dots used 18 best start 193468 |r| 0.862018640 next best 0.8465 loc  scale 
+4b-lower CONTROL              dots used 18 best start 168583 |r| 0.865233316 next best 0.8578 loc  scale 
+4b-lower NCTD 0.75            dots used 18 best start 155574 |r| 0.885205359 next best 0.8522 loc  scale 
+4b-lower NCTD 3               dots used 18 best start 249853 |r| 0.846330344 next best 0.8454 loc  scale 
+4b-lower PTX 30               dots used 18 best start 35597 |r| 0.875786062 next best 0.8707 loc  scale 
+4b-lower PTX 60               dots used 18 best start 118008 |r| 0.899478524 next best 0.8667 loc  scale 
+4b-lower PTX 60 + NCTD 0.75   dots used 18 best start 299569 |r| 0.848289017 next best 0.8323 loc  scale 
+4b-lower PTX 60 + NCTD 3      dots used 18 best start 10361 |r| 0.860884956 next best 0.8483 loc  scale 
+7 of 28 groups match the stream (|r| >= 0.99999) over 300000 draws

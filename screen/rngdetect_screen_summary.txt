@@ -1,0 +1,12 @@
+rngdetect screen of the 11 dot charts of Figs. 3 to 5 (page y coordinates of the dots, one 126-value column per chart)
+rngdetect 0.1.0; main index: 32038 streams, 1105 seeds, generator families: matlab:normal, matlab_v4:normal, matlab_v4:uniform, matlab_v5:normal, matlab_v5:uniform, numpy_legacy:normal:even, numpy_legacy:normal:even:w1, numpy_legacy:normal:odd, numpy_legacy:normal:odd:w1, numpy_legacy:uniform, numpy_legacy:uniform:w1, numpy_mt19937:normal, numpy_mt19937:uniform, numpy_pcg64:normal, numpy_pcg64:uniform, python_random:normal:even, python_random:normal:even:w1, python_random:normal:normalvariate, python_random:normal:odd, python_random:normal:odd:w1, python_random:uniform, python_random:uniform:w1, r_mt:normal:even, r_mt:normal:odd, r_mt:uniform, stata_kiss32:normal:invnormal, stata_kiss32:uniform, stata_mt64:normal:invnormal, stata_mt64:uniform
+matchers: ordered, sorted, trend (CPU, no deep pass); sequences tested: 137
+hits: 7
+  chart p8_panel1  numpy_legacy:normal:even seed 0  stream positions 1656-1673  values 0-17  tier 1  max residual 0.0030 pt
+  chart p8_panel1  numpy_legacy:normal:even seed 0  stream positions 1674-1691  values 18-35  tier 1  max residual 0.0025 pt
+  chart p8_panel1  numpy_legacy:normal:even seed 0  stream positions 1692-1709  values 36-53  tier 1  max residual 0.0035 pt
+  chart p8_panel1  numpy_legacy:normal:even seed 0  stream positions 1710-1727  values 54-71  tier 1  max residual 0.0019 pt
+  chart p8_panel1  numpy_legacy:normal:even seed 0  stream positions 1728-1745  values 72-89  tier 1  max residual 0.0039 pt
+  chart p8_panel1  numpy_legacy:normal:even seed 0  stream positions 1746-1763  values 90-107  tier 1  max residual 0.0039 pt
+  chart p8_panel1  numpy_legacy:normal:even seed 0  stream positions 1764-1781  values 108-125  tier 1  max residual 0.0020 pt
+charts with hits: p8_panel1 only (Fig. 4a upper chart); no hit for any other chart
