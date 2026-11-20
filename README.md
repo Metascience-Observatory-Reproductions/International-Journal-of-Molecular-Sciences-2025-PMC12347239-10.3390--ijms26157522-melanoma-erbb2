@@ -78,6 +78,18 @@ Run `python replay.py`; it ends with:
 <tr><td>18</td><td>0.11534</td><td>0.11536</td><td>0.27118</td><td>0.27118</td><td>0.58045</td><td>0.58045</td></tr>
 </table>
 
+## Figure overlays
+
+Red ring: a published dot that the generator reproduces. Black `+`: the generated value, at the dot's own x position. Grey ring: a dot of the figure that is not reproduced (`python make_overlays.py`).
+
+![Figure 4: 126 of 504 points reproduced](overlays/figure_4_overlay.png)
+
+Figure 4 of Lara-Vega et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure 4a, ERBB2 / DAPI chart, close-up: 126 of 126 points reproduced](overlays/figure_4_zoom_erbb2_upper.png)
+
+Close-up of the upper chart of Figure 4a of Lara-Vega et al. 2025 (CC BY 4.0), with markers added.
+
 ## Supporting observations (`python checks.py`)
 
 1. **Fit.** All 126 dots are within 0.0042 pt of the generated values. Each group's |r| with its stretch is at least 0.999999991; no other window of the 300,000 draws gives any group an |r| above 0.884 (`fit_groups.py`).
@@ -156,6 +168,7 @@ cover the rest of the reproduction.
 | `compare.csv` | written by `replay.py`: published, generated, diff per dot |
 | `extract_points.py`, `fit_groups.py`, `scan_pdf.py`, `screen/` | how the recipe was found (PyMuPDF and the PDF in `sources/` for the first and third); saved outputs |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, and the `compare.csv` they write |
+| `make_overlays.py`, `overlays/` | draws the figure overlays above (PyMuPDF, matplotlib; needs the PDF in `sources/`) |
 
 ## Run
 
@@ -163,6 +176,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
+python make_overlays.py
 cd rngdetect_replay_kit && python replay.py
 ```
 
